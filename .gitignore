@@ -1,0 +1,29 @@
+# Dependencies and generated output
+node_modules/
+dist/
+coverage/
+*.log
+.preview-*
+.npm-cache/
+
+# Local settings and credentials (never ship these to the browser)
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Future Terraform state and local caches
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+crash.log
